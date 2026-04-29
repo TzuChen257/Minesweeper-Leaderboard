@@ -21,6 +21,38 @@
 
 ---
 
+## 介面截圖
+
+以下截圖用於補充系統實際操作情境，README 仍以架構與功能說明為主，因此圖片尺寸刻意控制在中小尺寸，避免影響閱讀重點。
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>遊戲結果畫面</strong><br>
+      <sub>踩中地雷後顯示 Game Over，呈現地雷計數、遊戲時間與關卡格子狀態。</sub><br><br>
+      <img src="./docs/images/minesweeper-game-over.png" width="260" alt="踩地雷 Game Over 畫面">
+    </td>
+    <td width="50%" valign="top">
+      <strong>每日簽到機制</strong><br>
+      <sub>玩家每日首次登入可簽到並獲得積分，同時顯示本週簽到進度。</sub><br><br>
+      <img src="./docs/images/daily-checkin.png" width="300" alt="每日簽到畫面">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>個人資訊與闖關紀錄</strong><br>
+      <sub>整合玩家等級、積分、簽到狀態與 Easy / Advanced / Hard 三種關卡紀錄。</sub><br><br>
+      <img src="./docs/images/profile-record.png" width="330" alt="個人資訊與闖關紀錄畫面">
+    </td>
+    <td width="50%" valign="top">
+      <strong>Excel 報表匯出</strong><br>
+      <sub>使用 Apache POI 匯出關卡排行資料，並依關卡產生不同工作表。</sub><br><br>
+      <img src="./docs/images/excel-export.png" width="330" alt="Excel 匯出報表畫面">
+    </td>
+  </tr>
+</table>
+
+---
 ## 技術亮點
 
 | 類別 | 說明 |
